@@ -1,8 +1,14 @@
 RadDB is a web application for tracking radiology imaging equipment inventory (primarily x-ray imaging equipment) and surveys performed on the equipment.
 
-The application is designed to:
-* maintain a list of active, inactive and removed x-ray units and associated x-ray tubes
-* track dates of equipment testing for acceptance testing, annual testing, testing after major service and other types of testing
-* track recommendations resulting from testing
-* store testing reports
+The application is designed to track
+* radiology imaging equipment inventory
+* surveys performed on imaging equipment for
+** acceptance testing
+** annual surveys
+** surveys following major service
+** shielding surveys
+* service recommendations from surveys
+* store survey reports
 * store service reports
+* test equipment used for performing surveys
+* test equipment calibrations
