@@ -1,0 +1,1 @@
+The Pending surveys page shows a list of all equipment scheduled for testing that has not yet been performed.
