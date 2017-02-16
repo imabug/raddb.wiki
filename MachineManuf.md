@@ -1,0 +1,6 @@
+The manufacturer listing is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/MachineListing) listing, except the machines are grouped by manufacturer. The number of machines from each manufacturer is also listed.
+
+
+Clicking on a manufacturer, modality or location will open the equipment inventory listing page for the clicked link.
+
+If a user is logged in, edit/delete buttons are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) marks the machine and associated x-ray tubes deleted in the database.
