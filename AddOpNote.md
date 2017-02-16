@@ -1,0 +1,1 @@
+The Add operational note page is used to add an operational note for a machine. Operational notes are typically notes describing specific operating procedures, techniques, or other notes that are specific to a machine.
