@@ -2,5 +2,5 @@ The Surveys to be scheduled page shows a grid of all the equipment that remains 
 
 Machines are listed in alphabetical order.
 
-A new survey for a machine can be created by clicking on that machine. This opens up the [[Add new survey]] page.
+A new survey for a machine can be created by clicking on that machine. This opens up the [https://github.com/imabug/raddb/wiki/AddSurvey](Add new survey) page.
 
