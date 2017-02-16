@@ -6,3 +6,5 @@ The equipment listings pages shows lists of all the equipment being tracked by t
 * [Manufacturer listing](https://github.com/imabug/raddb/wiki/MachineManuf)
 * [Inactive machines](https://github.com/imabug/raddb/wiki/MachineInactive)
 * [Removed machines](https://github.com/imabug/raddb/wiki/MachineRemoved)
+* [Test Equipment](https://github.com/imabug/raddb/wiki/TestEquipment)
+* [Recent calibration dates](https://github.com/imabug/raddb/wiki/TestEquipmentCalDates)
