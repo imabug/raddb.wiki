@@ -1,4 +1,4 @@
-The modality listing is virtually identical to the [[List machine|equipment inventory]] listing, except the machines are grouped by modality. The number of machines in each modality is also listed.
+The modality listing is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/ListMachine) listing, except the machines are grouped by modality. The number of machines in each modality is also listed.
 
 
 Clicking on a manufacturer, modality or location will open the equipment inventory listing page for the clicked link.
