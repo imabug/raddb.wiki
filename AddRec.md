@@ -3,4 +3,12 @@ The Add new recommendations form is used to add a new recommendation for a surve
 Using the URI `/recommendations/create` opens a blank form as shown below.
 
 
-Using the URI `/recommendations/{id}/create` where {id} is a survey ID already stored in the database, the form for adding a new recommendation is displayed along with any other recommendations already stored for that survey ID.
+Using the URI `/recommendations/{id}/create` where `{id}` is a survey ID already stored in the database, the form for adding a new recommendation is displayed along with any other recommendations already stored for that survey ID.
+
+When adding a new recommendation, the following fields are required:
+* Survey ID
+* Recommendation
+
+If the Resolved box is checked for a new recommendation, the following fields are also required:
+* Resolution date
+* Resolved by
