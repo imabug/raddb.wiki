@@ -1,0 +1,7 @@
+The Survey Schedule dashboard shows a list of equipment tracked in the database along with two pairs of columns with the survey date and survey ID for each machine from the previous year and for the current year.
+
+The machine description links to the detail page for that machine.
+
+If there were any recommendations recorded for a survey, clicking the survey date will take the user to the recommendations listing page for that survey.
+
+If a survey report was uploaded for a survey, clicking the survey ID will open a PDF of the survey report in a separate window.
