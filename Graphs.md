@@ -1,3 +1,5 @@
+# Survey Graphs
+
 The Survey graphs page shows a set of bar charts of the equipment tests tracked by the application.
 
 ![Survey graphs page](https://github.com/imabug/raddb/blob/master/docs/images/SurveyGraphs.gif)
