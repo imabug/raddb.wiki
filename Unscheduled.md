@@ -4,3 +4,4 @@ Machines are listed in alphabetical order.
 
 A new survey for a machine can be created by clicking on that machine. This opens up the [Add new survey](https://github.com/imabug/raddb/wiki/AddSurvey) page.
 
+![Surveys to be scheduled](https://github.com/imabug/raddb/blob/master/docs/images/SurveyUnscheduled.gif)
