@@ -1,5 +1,6 @@
 The List machines menu opens the equipment inventory page listing all of the equipment tracked in the application.
 
+![Machine listing](https://github.com/imabug/raddb/blob/master/docs/images/ListMachines.gif)
 
 The equipment inventory listing shows the modality, manufacturer, model, serial number, description, location, age and room for each unit.
 
