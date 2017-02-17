@@ -2,4 +2,4 @@ The Removed machines listing is only available to logged in users and is virtual
 
 Clicking on a manufacturer, modality or modality will open the equipment inventory listing page for the clicked link.
 
-If a user is logged in, edit/delete buttons are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) has no effect on these machines.
+If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) has no effect on these machines.
