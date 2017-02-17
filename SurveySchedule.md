@@ -1,4 +1,4 @@
-The Survey Schedule dashboard shows a list of equipment tracked in the database along with two pairs of columns with the survey date and survey ID for each machine from the previous year and for the current year.
+The Survey Schedule [dashboard](https://github.com/imabug/raddb/wiki/Dashboards) shows a list of equipment tracked in the database along with two pairs of columns with the survey date and survey ID for each machine from the previous year and for the current year.
 
 ![Survey schedule](https://github.com/imabug/raddb/blob/master/docs/images/SurveySchedule.gif)
 
