@@ -11,3 +11,5 @@ Clicking on a description will open the [machine detail](https://github.com/imab
 The age of a unit is calculated based on the install date or manufacture date if present.
 
 Equipment is listed in order that each unit was added to the application.
+
+If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) marks the machine and associated x-ray tubes deleted in the database.
