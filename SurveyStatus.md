@@ -1,3 +1,5 @@
+# Survey Status
+
 The Survey Status dashboard shows a grid of all the equipment tracked in the database, grouped by modality, and the most recent test date for the unit.
 
 ![Survey status page](https://github.com/imabug/raddb/blob/master/docs/images/SurveyStatus.gif)
