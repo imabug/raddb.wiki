@@ -1,5 +1,7 @@
 The New Machine menu opens up a form for adding a new machine to the database.
 
+![Add machine page](https://github.com/imabug/raddb/blob/master/docs/images/AddMachine.gif)
+
 When adding a new machine, the following fields are required:
 * Modality
 * Description
