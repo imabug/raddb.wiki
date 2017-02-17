@@ -4,7 +4,7 @@ The List machines menu opens the equipment inventory page listing all of the equ
 
 The equipment inventory listing shows the modality, manufacturer, model, serial number, description, location, age and room for each unit.
 
-Clicking on a modality, manufacturer or location will open up the equipment listing page for the respective item. For example, clicking on a modality will open the equipment listing page showing all the equipment for that particular modality.
+Clicking on a [modality](https://github.com/imabug/raddb/wiki/MachineModality), [manufacturer](https://github.com/imabug/raddb/wiki/MachineManufacturer) or [location](https://github.com/imabug/raddb/wiki/MachineLocation) will open up the equipment listing page for the respective item. For example, clicking on a modality will open the equipment listing page showing all the equipment for that particular modality.
 
 Clicking on a description will open the [machine detail](https://github.com/imabug/raddb/wiki/MachineDetail) page for that unit.
 
