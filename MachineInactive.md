@@ -1,5 +1,6 @@
-The Inactive machines listing is only available to logged in users and is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/MachineListing) listing, except only machines with an "Inactive" status are shown. The "Inactive" status denotes machines that are still on site, but are have been removed from service/clinical use.
+The Inactive machines listing is only available to logged in users and is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/MachineListing) listing, except only machines with an "Inactive" status are shown.  The "Inactive" status denotes machines that are still on site, but are have been removed from service/clinical use.
 
+Under normal circumstances, it is expected that this list would be empty or very short.
 
 Clicking on a [modality](https://github.com/imabug/raddb/wiki/MachineModality), [manufacturer](https://github.com/imabug/raddb/wiki/MachineManufacturer) or [location](https://github.com/imabug/raddb/wiki/MachineLocation) will open the equipment inventory listing page for the clicked link.
 
