@@ -2,7 +2,7 @@
 
 There are two ways to retrieve a survey report.
 
-1. On the [survey schedule page](https://github.com/imabug/raddb/wiki/SurveySchedule), the survey ID will link to the survey report if one is available.
+1. On the [survey schedule page](https://github.com/imabug/raddb/wiki/SurveySchedule), the survey ID will link to the survey report if one is available. Clicking on the survey ID will open up the survey report in a separate browser window.
 2. On the [Machine detail](https://github.com/imabug/raddb/wiki/MachineDetail) page in the Survey information section, there will be a document icon under the Survey Report column if a survey report is available. Click on the icon to open the survey report in a separate window.
 
 ## How do I retrieve a service report?
