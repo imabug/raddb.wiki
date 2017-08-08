@@ -1,0 +1,3 @@
+The Mammo continuing experience page lists the two most recent test dates for each mammography unit or mammography workstation to document the [MQSA continuing experience requirement](https://www.fda.gov/Radiation-EmittingProducts/MammographyQualityStandardsActandProgram/Guidance/PolicyGuidanceHelpSystem/ucm052202.htm).
+
+The continuing experience page is accessed at `/mammo/{id]/showContExp` (where `{id}` is replaced with the database ID number for the person the report is being generated for. The ID numbers are found in the `testers` database table.
