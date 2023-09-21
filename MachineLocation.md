@@ -1,6 +1,6 @@
 The location listing is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/MachineListing) listing, except the machines are grouped by location. The number of machines in each location is also listed.
 
-![Location listing page](https://github.com/imabug/raddb/blob/master/docs/images/ListLocations.gif)
+![Location listing page](https://github.com/imabug/raddb/blob/main/docs/images/ListLocations.gif)
 
 Clicking on a [modality](https://github.com/imabug/raddb/wiki/MachineModality), [manufacturer](https://github.com/imabug/raddb/wiki/MachineManufacturer) or [location](https://github.com/imabug/raddb/wiki/MachineLocation) will open the equipment inventory listing page for the clicked link.
 
