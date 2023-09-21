@@ -22,4 +22,4 @@ Click on the drop down box and select the item to filter the equipment list on. 
 
 Filters can be cleared by clicking the 'x' in the Applied Filters line.
 
-![Machine listings applied filters](https://github.com/imabug/raddb/blob/main/docs/images/MachineListingModalityAppliedFilter.png)
+![Machine listings applied filters](https://github.com/imabug/raddb/blob/main/docs/images/MachineListingAppliedFilter.png)
