@@ -4,4 +4,4 @@ The Pending surveys page shows a list of all equipment scheduled for testing tha
 
 The list of pending surveys are all the scheduled tests with a date past the current date.
 
-![Pending survey list](https://github.com/imabug/raddb/blob/master/docs/images/SurveyPending.gif)
+![Pending survey list](https://github.com/imabug/raddb/blob/main/docs/images/SurveyPending.gif)
