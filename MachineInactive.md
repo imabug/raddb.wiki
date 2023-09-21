@@ -1,6 +1,6 @@
 # Inactive machines list
 
-The list of inactive machines can be viewed by selecting the Inactive filter from the [List machines]https://github.com/imabug/raddb/wiki/MachineListing) page.  The "Inactive" status denotes machines that are still on site, but are have been removed from service/clinical use.
+The list of inactive machines can be viewed by selecting the Inactive filter from the [List machines](https://github.com/imabug/raddb/wiki/MachineListing) page.  The "Inactive" status denotes machines that are still on site, but are have been removed from service/clinical use.
 
 ![Inactive machines list](https://github.com/imabug/raddb/blob/main/docs/images/ListInactive.gif)
 
