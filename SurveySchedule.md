@@ -6,6 +6,4 @@ The Survey Schedule [dashboard](https://github.com/imabug/raddb/wiki/Dashboards)
 
 The machine description links to the [detail page for that machine](https://github.com/imabug/raddb/wiki/MachineDetail).
 
-If there were any recommendations recorded for a survey, clicking the survey date will take the user to the [recommendations listing page](https://github.com/imabug/raddb/wiki/RecommendationListing) for that survey.
-
-If a survey report was uploaded for a survey, clicking the survey ID will open a PDF of the survey report in a separate window.
+If a survey report was uploaded for a survey, clicking the file icon next to the survey ID will open or download a PDF of the survey report.
