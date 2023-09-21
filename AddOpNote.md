@@ -2,4 +2,4 @@ The Add operational note page is used to add an operational note for a machine. 
 
 To add an operational note, select the machine from the drop down box and enter the note text in the Operational Note text box.
 
-![Add operational note page](https://github.com/imabug/raddb/blob/master/docs/images/AddOpNote.gif)
+![Add operational note page](https://github.com/imabug/raddb/blob/main/docs/images/AddOpNote.gif)
