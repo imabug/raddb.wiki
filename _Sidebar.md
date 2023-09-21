@@ -3,5 +3,4 @@
 * [Equipment Listings](https://github.com/imabug/raddb/wiki/EquipListings)
 * [Machines](https://github.com/imabug/raddb/wiki/Machines)
 * [Surveys](https://github.com/imabug/raddb/wiki/Surveys)
-* [Admin](https://github.com/imabug/raddb/wiki/Admin)
 * [FAQ](https://github.com/imabug/raddb/wiki/FAQ)
