@@ -1,3 +1,5 @@
+# Equipment Listings
+
 The List Machines (under the Listings menu) pages shows lists of all the equipment being tracked by the application. 
 
 ![Machine listings table](https://github.com/imabug/raddb/blob/main/docs/images/MachineListing.png)
