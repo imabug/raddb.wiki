@@ -13,7 +13,7 @@ The machine information section shows the identifying information for a particul
 
 ![Machine information section](https://github.com/imabug/raddb/blob/main/docs/images/MachineInfo.gif)
 
-If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown. The edit button (pencil icon) opens the [Edit machine](https://github.com/imabug/raddb/wiki/EditMachine) page allowing changes to be made to the machine information. The delete button (red X button) marks the machine and any associated x-ray tubes as deleted in the database.
+If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/main/docs/images/EditDeleteButtons.gif) are shown. The edit button (pencil icon) opens the [Edit machine](https://github.com/imabug/raddb/wiki/EditMachine) page allowing changes to be made to the machine information. The delete button (red X button) marks the machine and any associated x-ray tubes as deleted in the database.
 
 ### Tube information
 The x-ray tube information lists the active x-ray tubes associated with the machine:
@@ -25,7 +25,7 @@ The x-ray tube information lists the active x-ray tubes associated with the mach
 
 ![X-ray tube information section](https://github.com/imabug/raddb/blob/main/docs/images/TubeInfo.gif)
 
-If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown. The edit button (pencil icon) opens the [Edit x-ray tube](https://github.com/imabug/raddb/wiki/EditTube) page allowing changes to be made to the x-ray tube information. The delete button (red X button) marks the x-ray tubes as deleted in the database.
+If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/main/docs/images/EditDeleteButtons.gif) are shown. The edit button (pencil icon) opens the [Edit x-ray tube](https://github.com/imabug/raddb/wiki/EditTube) page allowing changes to be made to the x-ray tube information. The delete button (red X button) marks the x-ray tubes as deleted in the database.
 
 An "Add x-ray tube" link is also shown for logged in users. Clicking the link opens the [Add x-ray tube](https://github.com/imabug/raddb/wiki/AddTube) page allowing a new x-ray tube for the machine to be added.
 
