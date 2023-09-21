@@ -1,6 +1,6 @@
 The List machines menu opens the equipment inventory page listing all of the equipment tracked in the application.
 
-![Machine listing](https://github.com/imabug/raddb/blob/master/docs/images/ListMachines.gif)
+![Machine listing](https://github.com/imabug/raddb/blob/main/docs/images/ListMachines.gif)
 
 The equipment inventory listing shows the modality, manufacturer, model, serial number, description, location, age and room for each unit.
 
@@ -12,4 +12,4 @@ The age of a unit is calculated based on the install date or manufacture date if
 
 Equipment is listed in order that each unit was added to the application.
 
-If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) marks the machine and associated x-ray tubes deleted in the database.
+If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/main/docs/images/EditDeleteButtons.gif) are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) marks the machine and associated x-ray tubes deleted in the database.
