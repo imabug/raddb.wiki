@@ -5,6 +5,3 @@ The list of inactive machines can be viewed by selecting the Inactive filter fro
 ![Inactive machines list](https://github.com/imabug/raddb/blob/main/docs/images/ListInactive.gif)
 
 Under normal circumstances, it is expected that this list would be empty or very short.
-
-Clicking on a [modality](https://github.com/imabug/raddb/wiki/MachineModality), [manufacturer](https://github.com/imabug/raddb/wiki/MachineManufacturer) or [location](https://github.com/imabug/raddb/wiki/MachineLocation) will open the equipment inventory listing page for the clicked link.
-
