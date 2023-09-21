@@ -1,6 +1,6 @@
 The Edit x-ray tube page is used to edit the information stored for an x-ray tube.
 
-![Edit x-ray tube page](https://github.com/imabug/raddb/blob/master/docs/images/TubeEdit.gif)
+![Edit x-ray tube page](https://github.com/imabug/raddb/blob/main/docs/images/TubeEdit.gif)
 
 Existing x-ray tube information from the database is used to fill in the form fields.
 
