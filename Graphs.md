@@ -1,6 +1,11 @@
 # Survey Graphs
 
-The Survey graphs page shows a set of bar charts of the equipment tests tracked by the application.
+Several graphs provide a visual representation of the surveys tracked in the database.
+
+The charts are generated using the Google Charts API based on test dates stored in the database. All tests are counted, including equipment calibrations. Since the amount of equipment calibration related tests is relatively small compared to the total amount of equipment, the effect of including equipment calibrations is negligible.
+
+## Survey Count
+The Survey Count Graphs page shows a set of bar charts of the equipment tests tracked by the application.
 
 ![Survey graphs page](https://github.com/imabug/raddb/blob/main/docs/images/SurveyGraphs.gif)
 
@@ -12,4 +17,14 @@ The following bar charts show the number of tests per month for each year of tes
 
 ![Number of surveys per month bar charts](https://github.com/imabug/raddb/blob/main/docs/images/SurveyGraphsMonthCounts.gif)
 
-The bar charts are generated using the Google Charts API based on test dates stored in the database. All tests are counted, including equipment calibrations. Since the amount of equipment calibration related tests is relatively small compared to the total amount of equipment, the effect of including equipment calibrations is negligible.
+## Survey Calendar Chart
+
+The Daily Survey Count Calendar uses the Google Calendar Chart to illustrate the number of surveys tracked on a daily basis throughout the year.  The shading in each cell represents the number of surveys performed on that day, with darker shades indicating a higher number of surveys.
+
+![Daily survey count calendar chart](https://github.com/imabug/raddb/blob/main/docs/images/SurveyGraphCalendar.gif)
+
+## Survey Category Chart
+
+The Survey Category chart uses the Google Pie Chart to illustrate the number of surveys performed by survey type (Routine Compliance, Major service check, Acceptance, etc).
+
+![Survey category chart](https://github.com/imabug/raddb/blob/main/docs/images/SurveyGraphCategory.gif)
