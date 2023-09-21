@@ -17,3 +17,7 @@ The equipment list can be filtered by status, modality, manufacturer, and locati
 Click on the drop down box and select the item to filter the equipment list on.  For example, clicking C-Arm in the Modality dropdown list will show only the active C-arms in the equipment list.
 
 ![Machine listings filter dropdown](https://github.com/imabug/raddb/blob/main/docs/images/MachineListingModalityFilter.png)
+
+Filters can be cleared by clicking the 'x' in the Applied Filters line.
+
+![Machine listings applied filters](https://github.com/imabug/raddb/blob/main/docs/images/MachineListingModalityAppliedFilter.png)
