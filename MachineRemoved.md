@@ -1,5 +1,3 @@
-The Removed machines listing is only available to logged in users and is virtually identical to the [List machine](https://github.com/imabug/raddb/wiki/MachineListing) listing, except only machines with a "Removed" status are shown. The "Removed" status denotes machines that are no longer on site. They are kept in the database for historical reasons.
+Machines removed from service can be viewed by selecting the Removed filter in the [List machines](https://github.com/imabug/raddb/wiki/MachineListing) page. The "Removed" status denotes machines that are no longer on site. They are kept in the database for historical reasons.
 
-Clicking on a manufacturer, modality or modality will open the equipment inventory listing page for the clicked link.
-
-If a user is logged in, edit/delete buttons ![Edit/delete buttons](https://github.com/imabug/raddb/blob/master/docs/images/EditDeleteButtons.gif) are shown in the last column. Clicking the edit button (pencil icon) opens a page allowing the machine information to be edited. Clicking the delete button (red X icon) has no effect on these machines.
+![Removed machines](https://github.com/imabug/raddb/blob/main/docs/images/ListRemoved.gif)
