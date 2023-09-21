@@ -1,6 +1,6 @@
 The Add x-ray tube page is used to add a new x-ray tube to an x-ray machine.
 
-![Add x-ray tube page](https://github.com/imabug/raddb/blob/master/docs/images/TubeAdd.gif)
+![Add x-ray tube page](https://github.com/imabug/raddb/blob/main/docs/images/TubeAdd.gif)
 
 The form is used to store information about the x-ray tube:
 * Housing manufacturer, model, serial number
