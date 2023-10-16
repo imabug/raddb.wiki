@@ -6,11 +6,11 @@ lut:edit - edit an entry in the specified lookup table
 
 ## Synopsis
 
-`php artisan lut:edit [table]'
+`php artisan lut:edit [table]`
 
 ## Description
 
-This Artisan command is used to edit an entry in the lookup table specified by `[table]'.  [table] is a required argument and is one of the items in the list above.
+This Artisan command is used to edit an entry in the lookup table specified by `[table]`.  [table] is a required argument and is one of the items in the list above.
 
 The lookup tables are:
 
