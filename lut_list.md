@@ -1,4 +1,4 @@
-# lut:
+# lut:list
 
 ## Name
 
