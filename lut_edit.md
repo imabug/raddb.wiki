@@ -2,7 +2,7 @@
 
 ## Name
 
-lut:edit - edit an entry in the specified lookup table
+lut:edit - Artisan command to edit an entry in the specified lookup table
 
 ## Synopsis
 
@@ -10,7 +10,7 @@ lut:edit - edit an entry in the specified lookup table
 
 ## Description
 
-This Artisan command is used to edit an entry in the lookup table specified by `[table]`.  [table] is a required argument and is one of the items in the list above.
+This Artisan command is used to edit an entry in the lookup table specified by `[table]`.  [table] is a required argument and is one of the items in the list below.
 
 The lookup tables are:
 
