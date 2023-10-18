@@ -2,7 +2,7 @@
 
 ## Name
 
-lut:add - Add an entry to a lookup table.
+lut:add - Artisan command to add an entry to a lookup table.
 
 ## Synopsis
 
@@ -10,7 +10,7 @@ lut:add - Add an entry to a lookup table.
 
 ## Description
 
-Add an entry to one of the lookup tables in the database.  `[table]` is a required argument and is one of the items in the list above.
+Add an entry to one of the lookup tables in the database.  `[table]` is a required argument and is one of the items in the list below.
 
 The lookup tables are:
 
