@@ -29,4 +29,3 @@ Artisan commands specifically used for administering RadDB are listed below
 ## Data import
 
 * [import:gendata](https://github.com/imabug/raddb/wiki/import_gendata) - Import generator data from a spreadsheet.
-* [ import:survey](https://github.com/imabug/raddb/wiki/import_survey) - Import survey reports into the database.
