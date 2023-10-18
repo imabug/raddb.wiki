@@ -2,7 +2,7 @@
 
 ## Name
 
-lut:delete - Delete an entry to a lookup table.
+lut:delete - Artisan command to delete an entry to a lookup table.
 
 ## Synopsis
 
@@ -10,7 +10,7 @@ lut:delete - Delete an entry to a lookup table.
 
 ## Description
 
-Delete an entry to one of the lookup tables in the database.  `[table]` is a required argument and is one of the items in the list above.
+Delete an entry to one of the lookup tables in the database.  `[table]` is a required argument and is one of the items in the list below.
 
 The lookup tables are:
 
