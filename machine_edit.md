@@ -2,7 +2,7 @@
 
 ## Name
 
-machine:edit [machineID] - Artisan command to edit a machine in the database.
+machine:edit - Artisan command to edit a machine in the database.
 
 ## Synopsis
 
