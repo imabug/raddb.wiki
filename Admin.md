@@ -19,6 +19,7 @@ Artisan commands specifically used for administering RadDB are listed below
 ## Surveys
 
 * [survey:add](https://github.com/imabug/raddb/wiki/survey_add) - Add a new survey for a machine.
+* survey:cancel - Cancel a scheduled survey.
 * [surveyreport:add](https://github.com/imabug/raddb/wiki/surveyrep_add) - Upload a survey report to the database.
 
 ## Tubes
